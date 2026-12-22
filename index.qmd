@@ -3,6 +3,12 @@ pagetitle: "Alex Miklashevsky | Cognitive scientist"
 description: "Cognitive scientist investigating how embodied processes shape human cognition: language, numbers, space, time, and affective meaning."
 toc: false
 page-layout: full
+listing:
+  id: recent-pubs
+  contents: data/publications.yml
+  template: _recent-publications.ejs
+  sort: false
+  max-items: 3
 ---
 
 ::: {.profile-grid}
@@ -74,11 +80,22 @@ I currently work as an acting professor of cognitive neuroscience at the [Univer
 
 :::
 
-::: {.home-section}
+::: {.home-section .two-col}
+::: {}
+## Recent publications
+
+:::{#recent-pubs}
+:::
+
+[All publications](publications.qmd)
+:::
+
+::: {}
 ## For students and colleagues
 
 - [How to find a PhD or postdoc position in Germany](students/find-phd-or-postdoc-in-germany.qmd)
 - [Mailing lists and professional societies](students/mailing-lists-societies.qmd)
 - [How I evaluate theses](students/thesis-evaluation.qmd)
 - [Moving on from OSF: a simple GitHub + Zenodo workflow](students/osf-alternatives.qmd)
+:::
 :::
