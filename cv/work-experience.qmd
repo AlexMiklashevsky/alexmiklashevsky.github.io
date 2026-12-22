@@ -1,4 +1,5 @@
 ---
+description: "Work experience of Alex Miklashevsky: University of Potsdam, Museum für Naturkunde Berlin, Free University of Berlin, Tomsk State University."
 title: "Work experience"
 toc: false
 ---

@@ -1,4 +1,5 @@
 ---
+description: "Education, further training, software and language skills of Alex Miklashevsky (Ph.D. in Cognitive Science, Ph.D. in Linguistics)."
 title: "Education and skills"
 ---
 

@@ -1,4 +1,5 @@
 ---
+description: "Bachelor's and master's thesis topics supervised by Alex Miklashevsky in embodied cognition and psycholinguistics, and how to apply."
 title: "Thesis supervision"
 ---
 

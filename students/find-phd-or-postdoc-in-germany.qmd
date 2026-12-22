@@ -1,4 +1,5 @@
 ---
+description: "A practical guide to finding a PhD or postdoc position in Germany in cognitive science, psychology and linguistics: job portals, funding and how to contact supervisors."
 title: "How to find a PhD or postdoc position in Germany"
 ---
 

@@ -1,4 +1,5 @@
 ---
+description: "Privacy information for this website: no cookies, no third-party content, hosting on GitHub Pages, cookie-free visitor statistics."
 title: "Privacy"
 toc: false
 ---

@@ -1,4 +1,5 @@
 ---
+description: "How to contact Alex Miklashevsky: email, postal address at the University of Potsdam, and academic profiles (ORCID, Google Scholar, OSF, GitHub)."
 title: "Contact"
 toc: false
 ---

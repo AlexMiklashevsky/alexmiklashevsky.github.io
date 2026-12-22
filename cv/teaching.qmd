@@ -1,4 +1,5 @@
 ---
+description: "Teaching by Alex Miklashevsky: courses in cognitive neuroscience, psychology, statistics and linguistics, study program development, thesis supervision and reviewing."
 title: "Teaching"
 ---
 

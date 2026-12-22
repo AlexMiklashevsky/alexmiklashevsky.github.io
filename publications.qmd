@@ -1,4 +1,5 @@
 ---
+description: "Publications by Alex Miklashevsky on embodied cognition, psycholinguistics, numerical cognition and individual differences, with DOIs and open materials."
 title: "Publications"
 toc: false
 listing:

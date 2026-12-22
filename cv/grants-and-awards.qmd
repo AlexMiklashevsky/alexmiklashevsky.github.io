@@ -1,4 +1,5 @@
 ---
+description: "Grants, scholarships and awards received by Alex Miklashevsky."
 title: "Grants and awards"
 ---
 

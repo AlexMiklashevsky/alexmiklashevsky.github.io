@@ -1,5 +1,5 @@
 ---
-pagetitle: "Alex Miklashevsky | Cognitive scientist"
+pagetitle: "Cognitive scientist"
 description: "Cognitive scientist investigating how embodied processes shape human cognition: language, numbers, space, time, and affective meaning."
 toc: false
 page-layout: full
@@ -22,9 +22,7 @@ listing:
 Photo: Ernst Kaczynski
 :::
 
-::: {.name}
-Alex Miklashevsky
-:::
+<h1 class="name">Alex Miklashevsky</h1>
 
 ::: {.role}
 Acting Professor of Cognitive Neuroscience
@@ -46,7 +44,7 @@ Acting Professor of Cognitive Neuroscience
 :::
 
 ::: {.about}
-# About me
+## About me {.about-title}
 
 I am a cognitive scientist investigating how embodied processes shape human cognition, with a focus on how motor systems, semantics, and attention interact with abstract concepts. My work integrates behavioral experiments with continuous physiological measures, such as grip force or eye tracking, to uncover how the body contributes to understanding language, numbers, space, time, and affective meaning. This research bridges cognitive psychology, linguistics, and embodied cognition, highlighting both shared mechanisms and individual differences in cognitive processing.
 

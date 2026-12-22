@@ -1,4 +1,5 @@
 ---
+description: "A step-by-step workflow for replacing OSF: private collaboration on GitHub and long-term archiving with a DOI on Zenodo."
 title: "Moving on from OSF: A simple GitHub + Zenodo workflow"
 image: ../images/osf-to-github-zenodo.jpg
 ---

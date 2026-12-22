@@ -1,4 +1,5 @@
 ---
+description: "Searchable list of mailing lists and professional societies in psychology, cognitive science, neuroscience and linguistics, with a focus on Germany."
 title: "Mailing lists and societies"
 ---
 

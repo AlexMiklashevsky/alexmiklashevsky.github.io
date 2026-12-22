@@ -1,4 +1,5 @@
 ---
+description: "Open research resources by Alex Miklashevsky and colleagues, including an overview of sensorimotor word norms across languages."
 title: "Resources"
 toc: false
 ---

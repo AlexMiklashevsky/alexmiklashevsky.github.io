@@ -1,4 +1,6 @@
-# alex.miklashevsky.github.io
+# alexmiklashevsky.github.io
+
+Live site: https://alexmiklashevsky.github.io/
 
 Personal academic website of Alex Miklashevsky, built with [Quarto](https://quarto.org) and published on GitHub Pages.
 
@@ -7,7 +9,7 @@ Personal academic website of Alex Miklashevsky, built with [Quarto](https://quar
 Every push to `main` rebuilds and publishes the site automatically (GitHub Actions, about 1-2 minutes). You never need to upload HTML.
 
 - **Small edits in the browser:** open a file on github.com, click the pencil icon, edit, „Commit changes“.
-- **Longer edits on your computer:** open `alex.miklashevsky.github.io.Rproj` in RStudio, edit the `.qmd` files, preview with „Render Website“, then commit and push.
+- **Longer edits on your computer:** open the project in RStudio, edit the `.qmd` files, preview with „Render Website“, then commit and push.
 
 | What | Where |
 |---|---|

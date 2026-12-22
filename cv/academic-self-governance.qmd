@@ -1,4 +1,5 @@
 ---
+description: "Academic self-governance, conference organization, science communication and volunteering of Alex Miklashevsky."
 title: "Academic self-governance and social work"
 ---
 

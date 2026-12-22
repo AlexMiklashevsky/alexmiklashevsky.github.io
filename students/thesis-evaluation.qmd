@@ -1,4 +1,5 @@
 ---
+description: "How Alex Miklashevsky evaluates bachelor's and master's theses: 27 criteria in eight sections, downloadable templates and an example review."
 title: "Thesis evaluation"
 ---
 
