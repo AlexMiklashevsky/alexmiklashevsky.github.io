@@ -7,6 +7,16 @@ I supervise bachelor's and master's theses in cognitive science, psychology, lin
 
 Please read this page before contacting me. It answers most questions about topics, requirements and the application process.
 
+```{=html}
+<div class="video-block">
+<a class="video-card" href="https://www.youtube.com/watch?v=1y4xUDpn764" aria-label="Watch the video „My research on embodied language“ on YouTube">
+<img src="../images/video-thumbnail.jpg" alt="Alex Miklashevsky talking about his research" width="800" height="450" loading="lazy">
+<span class="play" aria-hidden="true"><i class="bi bi-play-fill"></i></span>
+</a>
+<div class="video-caption">Video: My research on embodied language (YouTube) - in German with English subtitles</div>
+</div>
+```
+
 ## Topic areas
 
 ### 1. Embodied and grounded meaning

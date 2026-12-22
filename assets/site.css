@@ -154,3 +154,14 @@ main p, main li { overflow-wrap: break-word; }
   .nav-footer > div { min-height: 0 !important; margin: 0 !important; padding: 0 !important; }
   .nav-footer .footer-items { margin: 0; }
 }
+
+/* Video thumbnail (links to YouTube, nothing embedded) */
+.video-block { max-width: 460px; margin: 1.5rem 0 1rem; }
+.video-card { display: block; position: relative; border-radius: 8px; overflow: hidden; text-decoration: none; color: inherit; }
+.video-card img { display: block; width: 100%; height: auto; margin: 0; transition: transform .2s ease; }
+.video-card:hover img { transform: scale(1.03); }
+.video-card .play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 56px; height: 56px; border-radius: 50%;
+  background: rgba(31, 138, 112, .92); display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.6rem; }
+.video-card:focus-visible { outline: 3px solid var(--am-accent); outline-offset: 3px; }
+.video-caption { font-size: .85rem; color: var(--am-muted); margin-top: .4rem; }
+@media (prefers-reduced-motion: reduce) { .video-card img { transition: none; } }
