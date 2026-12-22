@@ -10,35 +10,35 @@ Formatted following APA 7. Titles of contributions in other languages are transl
 
 ## 2026
 
-- Miklashevsky, A., & Khrabrova, A. (2026). *When less is more: Reduced interoceptive trust enhances processing of interoceptive language* [Conference presentation]. Language and the Brain Symposium in memoriam of Friedemann Pulvermüller, Berlin, Germany.
-- Miklashevsky, A., Ulianova, T., & Platonova, O. (2026). *Individual variability in embodied language processing: Reusing open data* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2026), Lancaster, UK.
+- Miklashevsky, A., & Khrabrova, A. (2026, September 3-4). *When less is more: Reduced interoceptive trust enhances processing of interoceptive language* [Conference presentation]. Language and the Brain Symposium in memoriam of Friedemann Pulvermüller, Berlin, Germany.
+- Miklashevsky, A., Ulianova, T., & Platonova, O. (2026, July 29-31). *Individual variability in embodied language processing: Reusing open data* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2026), Lancaster, UK.
 - Semmann, M., Bockermann, C., Drechsler, R., Hastik, C., Hennig, C., Janz, A., Jünnemann, S., Klawonn, A., Knepper, J., Miklashevsky, A., Nowotka, D., Pfuhl, H., Saßmannshausen, L., Schwenk, G., Weinert, H., Weiß, K., & Steinmann, L. (2026, September 22-25). *Classification of the research activities of the Digital and Data Science Community* [Workshop presentation]. Informatik Festival 2026, Dresden, Germany. [Original (German): Klassifikation der Forschungsaktivitäten der Digital and Data Science Community]{.orig}
 
 ## 2024
 
-- Miklashevsky, A., Heinle, K., Albrecht, C., Szigli, K., Loginova, K., & Petersen, M. (2024). *WiNoDa Knowledge Lab: A data competence center for natural science collections and object-related data* [Conference presentation]. NFDI4Objects Community Meeting 2024, Mainz, Germany. [Original (German): WiNoDa Knowledge Lab: Ein Datenkompetenzzentrum für Naturwissenschaftliche Sammlungen und Objektzentrierte Daten]{.orig}
+- Miklashevsky, A., Heinle, K., Albrecht, C., Szigli, K., Loginova, K., & Petersen, M. (2024, September 25-27). *WiNoDa Knowledge Lab: A data competence center for natural science collections and object-related data* [Conference presentation]. NFDI4Objects Community Meeting 2024, Mainz, Germany. [Original (German): WiNoDa Knowledge Lab: Ein Datenkompetenzzentrum für Naturwissenschaftliche Sammlungen und Objektzentrierte Daten]{.orig}
 - Heinle, K., Miklashevsky, A., Albrecht, C., Szigli, K., Loginova, K., & Petersen, M. (2024). *WiNoDa: Knowledge lab for natural science collections and object-related data* [Conference presentation]. 25th Annual Meeting of the German Initiative for Network Information (DINI), Potsdam, Germany. [Original (German): WiNoDa Knowledge Lab: Wissenslabor für naturwissenschaftliche Sammlungen und objektzentrierte Daten. Die 25. Jahrestagung der Deutschen Initiative für Netzwerkinformation (DINI)]{.orig}
-- Miklashevsky, A., Reifegerste, J., García, A. M., Pulvermüller, F., Balota, D. A., Veríssimo, J., & Ullman, M. T. (2024). *The impact of aging and task on the processing advantage for action words* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2024), Berlin, Germany.
-- Ranzini, M., & Miklashevsky, A. (2024). *How to build theoretical consensus in numerical cognition* [Conference presentation]. Mathematical Cognition and Learning Society Conference (MCLS 2024), Washington, D.C., USA.
-- Miklashevsky, A., Albrecht, C., Heinle, K., Szigli, K., & Petersen, M. (2024). *WiNoDa Knowledge Lab: A data competence center for research with natural history objects* [Presentation]. Long Night of the Sciences, Museum für Naturkunde Berlin, Germany. [Original (German): WiNoDa Knowledge Lab: Ein Datenkompetenzzentrum für die Forschung mit naturkundlichen Objekten]{.orig}
-- Miklashevsky, A., Fischer, M. H., & Lindemann, O. (2024). *The power of mind: The use of force sensors to measure cognitive processes* [Conference presentation]. Conference of Experimental Psychologists (TeaP 2024), Regensburg, Germany.
+- Miklashevsky, A., Reifegerste, J., García, A. M., Pulvermüller, F., Balota, D. A., Veríssimo, J., & Ullman, M. T. (2024, October 3-5). *The impact of aging and task on the processing advantage for action words* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2024), Berlin, Germany.
+- Ranzini, M., & Miklashevsky, A. (2024, June 26-28). *How to build theoretical consensus in numerical cognition* [Conference presentation]. Mathematical Cognition and Learning Society Conference (MCLS 2024), Washington, D.C., USA.
+- Miklashevsky, A., Albrecht, C., Heinle, K., Szigli, K., & Petersen, M. (2024, June 22). *WiNoDa Knowledge Lab: A data competence center for research with natural history objects* [Presentation]. Long Night of the Sciences, Museum für Naturkunde Berlin, Germany. [Original (German): WiNoDa Knowledge Lab: Ein Datenkompetenzzentrum für die Forschung mit naturkundlichen Objekten]{.orig}
+- Miklashevsky, A., Fischer, M. H., & Lindemann, O. (2024, March 17-20). *The power of mind: The use of force sensors to measure cognitive processes* [Conference presentation]. Conference of Experimental Psychologists (TeaP 2024), Regensburg, Germany.
 
 ## 2023
 
 - Miklashevsky, A. (2023). *Analysis of grip force data and bimanual force registration* [Presentation]. Meeting of the Grip Force Network, Online.
-- Kühne, K., & Miklashevsky, A. (2023). *Not on time alone? Situated flexibility of embodied time concepts* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2023), Messina, Italy.
-- Pohl, J., & Miklashevsky, A. (2023). *Vertical and horizontal space-valence associations: A meta-analysis* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2023), Messina, Italy.
-- Miklashevsky, A. (2023). *Sensorimotor semantics: Individual variability of effects* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2023), Messina, Italy.
-- Platonova, O., & Miklashevsky, A. (2023). *Embodied cognition, fast and slow: The crucial role of timing for sensorimotor semantic activation* [Conference presentation]. 23rd Meeting of the European Society for Cognitive Psychology (ESCoP 2023), Porto, Portugal.
-- Miklashevsky, A., Reifegerste, J., García, A. M., Pulvermüller, F., Balota, D. A., & Ullman, M. T. (2023). *As embodiment comes of age: A processing advantage for action words is modulated by aging and the task* [Conference presentation]. 23rd Meeting of the European Society for Cognitive Psychology (ESCoP 2023), Porto, Portugal.
+- Kühne, K., & Miklashevsky, A. (2023, September 29-30). *Not on time alone? Situated flexibility of embodied time concepts* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2023), Messina, Italy.
+- Pohl, J., & Miklashevsky, A. (2023, September 29-30). *Vertical and horizontal space-valence associations: A meta-analysis* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2023), Messina, Italy.
+- Miklashevsky, A. (2023, September 29-30). *Sensorimotor semantics: Individual variability of effects* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2023), Messina, Italy.
+- Platonova, O., & Miklashevsky, A. (2023, September 6-9). *Embodied cognition, fast and slow: The crucial role of timing for sensorimotor semantic activation* [Conference presentation]. 23rd Meeting of the European Society for Cognitive Psychology (ESCoP 2023), Porto, Portugal.
+- Miklashevsky, A., Reifegerste, J., García, A. M., Pulvermüller, F., Balota, D. A., & Ullman, M. T. (2023, September 6-9). *As embodiment comes of age: A processing advantage for action words is modulated by aging and the task* [Conference presentation]. 23rd Meeting of the European Society for Cognitive Psychology (ESCoP 2023), Porto, Portugal.
 - Miklashevsky, A. (2023). *Processing sensorimotor language: Contextual flexibility and individual variability* [Invited talk]. Brain Language Laboratory, Freie Universität Berlin, Germany.
-- Miklashevsky, A., Fischer, M. H., & Lindemann, O. (2023). *Force- and space-related associations in number processing* [Conference presentation]. Conference of Experimental Psychologists (TeaP 2023), Trier, Germany.
+- Miklashevsky, A., Fischer, M. H., & Lindemann, O. (2023, March 26-29). *Force- and space-related associations in number processing* [Conference presentation]. Conference of Experimental Psychologists (TeaP 2023), Trier, Germany.
 
 ## 2022
 
-- Miklashevsky, A., & Kühne, K. (2022). *Situated flexibility of time concepts: The role of task* [Conference presentation]. 22nd Meeting of the European Society for Cognitive Psychology (ESCoP 2022), Lille, France.
-- Platonova, O., & Miklashevsky, A. (2022). *Early stages of semantic processing elicit sensitivity to perceptual semantics: Behavioral study* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2022), Lille, France.
-- Miklashevsky, A., Kulkova, E., & Fischer, M. H. (2022). *Emotions at our fingertips: Grip force signatures of emotional information processing* [Conference presentation]. 9th MindBrainBody Symposium, Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany (online).
+- Miklashevsky, A., & Kühne, K. (2022, August 29-September 1). *Situated flexibility of time concepts: The role of task* [Conference presentation]. 22nd Meeting of the European Society for Cognitive Psychology (ESCoP 2022), Lille, France.
+- Platonova, O., & Miklashevsky, A. (2022, August 27-29). *Early stages of semantic processing elicit sensitivity to perceptual semantics: Behavioral study* [Conference presentation]. Embodied and Situated Language Processing Conference (ESLP 2022), Lille, France.
+- Miklashevsky, A., Kulkova, E., & Fischer, M. H. (2022, March 16-18). *Emotions at our fingertips: Grip force signatures of emotional information processing* [Conference presentation]. 9th MindBrainBody Symposium, Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany (online).
 - Miklashevsky, A. (2022). *Modern studies of embodied semantics* [Invited talk]. Peoples' Friendship University of Russia (RUDN), Moscow, Russia (online).
 
 ## 2021
@@ -58,7 +58,7 @@ Formatted following APA 7. Titles of contributions in other languages are transl
 ## 2019
 
 - Bogdanova, O. Y., Miklashevsky, A., Bogdanova, E. L., & Soldatenkova, O. B. (2019). *Non-cognitive characteristics of secondary school learners associated with foreign language learning and achievement: Longitudinal perspective* [Conference presentation]. Conference of the International Society for the Study of Individual Differences (ISSID 2019), Florence, Italy.
-- Miklashevsky, A., Lindemann, O., & Fischer, M. H. (2019). *Catch the star! Spatial information activates the motor system* [Conference presentation]. 21st Conference of the European Society for Cognitive Psychology (ESCoP 2019), Tenerife, Spain.
+- Miklashevsky, A., Lindemann, O., & Fischer, M. H. (2019, September 25-28). *Catch the star! Spatial information activates the motor system* [Conference presentation]. 21st Conference of the European Society for Cognitive Psychology (ESCoP 2019), Tenerife, Spain.
 
 ## 2018
 
