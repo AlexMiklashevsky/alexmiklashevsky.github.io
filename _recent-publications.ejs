@@ -1,6 +1,2 @@
-<% for (const item of items) { %>
-<div class="recent-pub" <%= metadataAttrs(item) %>>
-<div class="pub-title"><%= item.title %></div>
-<div class="recent-meta"><%= item.authors %> (<%= item.status ? item.status : item.year %>). <em><%= item.venue %></em><% if (item.doi) { %> · <a href="https://doi.org/<%= item.doi %>">doi</a><% } %></div>
-</div>
+<% for (const item of items) { let href = item.doi ? "https://doi.org/" + item.doi : (item.url ? item.url : (item.links && item.links.length ? item.links[0].url : "publications.html")); %><a class="recent-pub" href="<%= href %>"><span class="pub-title"><%= item.title %></span><span class="recent-meta"><%= item.authors %> (<%= item.status ? item.status : item.year %>). <em><%= item.venue %></em></span></a>
 <% } %>
