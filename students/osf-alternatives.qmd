@@ -1,6 +1,9 @@
 ---
 title: "Moving on from OSF: A simple GitHub + Zenodo workflow"
+image: ../images/osf-to-github-zenodo.jpg
 ---
+
+![](../images/osf-to-github-zenodo.jpg){fig-alt="Arrow from the OSF logo to the GitHub and Zenodo logos" width="400px"}
 
 For a long time, I've used the Open Science Framework (OSF) to collaborate with co-authors on a project and, later, to publish the datasets and code that came out of it. It's been a reliable part of my workflow, one of those tools you stop thinking about because it just works. I have almost 20 projects on OSF organized this way.
 
