@@ -4,6 +4,7 @@ project:
   resources:
     - data/mailing-lists.csv
     - assets/csv-table.js
+    - files/*
 
 website:
   title: "Alex Miklashevsky"

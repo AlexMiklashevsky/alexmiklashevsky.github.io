@@ -6,6 +6,20 @@ As a researcher and university lecturer, I regularly supervise and evaluate bach
 
 In the German academic system, grades range from 1.0 (excellent) to 5.0 (the lowest possible grade), with steps of 0.3 in between. Any grade below 4.0 counts as a fail. These intermediate steps allow for more nuanced differentiation and often reflect quality differences more precisely than full grades alone.
 
+```{=html}
+<div class="grade-scale" role="img" aria-label="German grading scale: 1.0 and 1.3 excellent, 1.7 to 2.3 good, 2.7 to 3.3 satisfactory, 3.7 and 4.0 sufficient (all pass); 4.3 to 5.0 insufficient (fail)">
+  <div class="gs-row gs-grades">
+    <span style="background:#14805e">1.0</span><span style="background:#1a8f5f">1.3</span><span style="background:#1e9e57">1.7</span><span style="background:#22a84f">2.0</span><span style="background:#2bb34d">2.3</span><span style="background:#47c04f">2.7</span><span style="background:#5fc85a">3.0</span><span style="background:#78d06b">3.3</span><span style="background:#90d97c">3.7</span><span style="background:#a6e08d">4.0</span><span style="background:#f26d6d">4.3</span><span style="background:#ee4444">4.7</span><span style="background:#e31b1b">5.0</span>
+  </div>
+  <div class="gs-row gs-labels">
+    <span style="grid-column:span 2">excellent</span><span style="grid-column:span 3">good</span><span style="grid-column:span 3">satisfactory</span><span style="grid-column:span 2">sufficient</span><span style="grid-column:span 3">insufficient</span>
+  </div>
+  <div class="gs-row gs-pass">
+    <span style="grid-column:span 10;background:#b9e23f">pass</span><span style="grid-column:span 3;background:#f8a9a9">fail</span>
+  </div>
+</div>
+```
+
 One thing I always try to do is communicate criteria openly from the very beginning of supervision. This isn't just about fairness, it's also practical. When students know what matters, they can better judge their own progress and focus on the things that will genuinely improve their thesis. I've seen many students become more confident when expectations are no longer a mystery.
 
 The criteria I use are designed primarily for empirical master's theses in psychology or linguistics. Such theses typically involve planning and conducting an empirical study or conducting secondary data analyses, including data acquisition or access, statistical evaluation, and interpretation. Other disciplines or programs may follow different requirements, for example, theoretical theses in the humanities or more design-oriented work in applied fields.
@@ -25,7 +39,7 @@ My evaluation framework comprises 27 parameters divided into eight sections:
 7. Discussion and interpretation
 8. General evaluation criteria
 
-[Download the evaluation template](https://drive.google.com/uc?export=open&id=1Hqo-mWAB8ybs3K6gv0NEcU46o_WAXphI){.btn .btn-outline-primary}
+[Download the evaluation template (Excel)](../files/MSc_thesis_evaluation_template.xlsx){.btn .btn-outline-primary}
 
 Those 27 parameters might sound like a lot, but they help me stay consistent: no gut feelings, no „this just seems like a 2.0“.
 
@@ -39,7 +53,7 @@ The last step is the formal written review. Because the evaluation is detailed a
 
 An anonymized example of such a review follows below.
 
-[Download the review template](https://drive.google.com/uc?export=open&id=1LqUfQ5ods_JtrjH3NMwA8X4tOlwQi4j5){.btn .btn-outline-primary}
+[Download the review template (Word)](../files/Thesis_review_template.docx){.btn .btn-outline-primary}
 
 ::: {.callout-note appearance="minimal"}
 **Review of the master's thesis „Semantic Priming and Conceptual Framing in Multilingual Environments: Effects on Cognitive Load and Lexical Retrieval“ by Lena Hinterberger**

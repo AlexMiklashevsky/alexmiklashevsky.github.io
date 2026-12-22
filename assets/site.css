@@ -112,3 +112,13 @@ table.csv td a:hover { text-decoration: underline; }
 .resource-card h3 { margin-top: 0; }
 .resource-card .btn { margin: .2rem .5rem .8rem 0; }
 .resource-card .btn-primary { color: #fff; }
+
+/* German grading scale (thesis evaluation) */
+.grade-scale { max-width: 640px; margin: 1.5rem auto; font-size: .95rem; }
+.grade-scale .gs-row { display: grid; grid-template-columns: repeat(13, 1fr); }
+.grade-scale span { text-align: center; padding: .35rem 0; border: 1px solid #9aa0a6; margin: -1px 0 0 -1px; color: #1b1d21; }
+.grade-scale .gs-grades span { color: #fff; font-weight: 600; }
+.grade-scale .gs-grades span:nth-child(n+6):nth-child(-n+10) { color: #1b1d21; }
+.grade-scale .gs-labels span { background: #fff; }
+body.quarto-dark .grade-scale .gs-labels span { background: #2a2d33; color: #e6e8ee; }
+@media (max-width: 600px) { .grade-scale { font-size: .72rem; } }
