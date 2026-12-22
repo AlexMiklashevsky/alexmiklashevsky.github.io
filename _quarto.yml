@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - data/mailing-lists.csv
+    - assets/csv-table.js
 
 website:
   title: "Alex Miklashevsky"

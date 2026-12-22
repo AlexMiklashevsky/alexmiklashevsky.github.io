@@ -12,3 +12,12 @@ Mailing lists and professional societies are one of the most effective ways to [
 - Some positions never appear on public job boards and are only shared in disciplinary networks.
 - You get highly targeted ads relevant to your subfield (e.g., psycholinguistics, cognitive neuroscience, computational modelling).
 - It helps you understand what kinds of research groups, projects, and methods are active in Germany.
+
+## Mailing lists and societies
+
+Click a name to open the website. The list is also available as a [CSV file](../data/mailing-lists.csv) for download and reuse.
+
+::: {.csv-table data-src="../data/mailing-lists.csv" data-filters="Discipline,Region" data-link="Link"}
+:::
+
+<script src="../assets/csv-table.js"></script>
