@@ -6,10 +6,12 @@ toc: false
 
 This is a personal academic website of Alex Miklashevsky (contact: [armanster31@gmail.com](mailto:armanster31@gmail.com)).
 
-**No cookies, no tracking across sites.** The website sets no cookies and loads no content from third parties: fonts and all other files are served from this website itself. Videos and maps are linked, not embedded.
+**No cookies, no tracking across sites.** The website sets no cookies and does not track you across websites.
 
 **Hosting.** The website is hosted on GitHub Pages (GitHub, Inc.). When you open a page, GitHub processes technical data such as your IP address to deliver the page and to keep the service secure. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-**Visitor statistics.** The website may count visits with [GoatCounter](https://www.goatcounter.com), which sets no cookies and stores no personal data. It records page views, the referring site, browser, screen size and country, only as totals. See the [GoatCounter privacy policy](https://www.goatcounter.com/privacy).
+**Visitor statistics.** The website counts visits with [GoatCounter](https://www.goatcounter.com), an open-source, privacy-friendly analytics service. GoatCounter sets no cookies, does not track you across websites and stores no personal data such as IP addresses. It records only aggregate information: which page was viewed, the referring site, browser and operating system, screen size, and country. These totals are used only to see how the website is used. See the [GoatCounter privacy policy](https://www.goatcounter.com/privacy).
+
+**Third-party requests.** The only external request is the GoatCounter counting script (gc.zgo.at). Fonts and all other files are served from this website itself; videos and maps are linked, not embedded.
 
 **External links** lead to other websites, which have their own privacy policies.

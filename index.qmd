@@ -1,5 +1,5 @@
 ---
-pagetitle: "Cognitive scientist"
+pagetitle: "Alex Miklashevsky | Cognitive scientist"
 description: "Cognitive scientist investigating how embodied processes shape human cognition: language, numbers, space, time, and affective meaning."
 toc: false
 page-layout: full
@@ -8,7 +8,6 @@ listing:
   contents: data/publications.yml
   template: _recent-publications.ejs
   sort: false
-  max-items: 3
 ---
 
 ::: {.profile-grid}
@@ -84,7 +83,7 @@ An [interview with the Potsdam Graduate School](https://www.uni-potsdam.de/de/na
 
 ::: {.home-section .two-col}
 ::: {}
-## Recent publications
+## Latest publications
 
 :::{#recent-pubs}
 :::

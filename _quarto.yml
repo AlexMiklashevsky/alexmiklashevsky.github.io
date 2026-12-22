@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  post-render:
+    - scripts/home-title.ts
   resources:
     - data/mailing-lists.csv
     - assets/csv-table.js
