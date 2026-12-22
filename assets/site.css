@@ -17,7 +17,8 @@
 body.quarto-dark { --am-accent: #5cc6a8; --am-muted: #9a9ea6; --am-rule: #2e3137; --am-soft: #24272c; }
 
 body { font-size: 1.02rem; line-height: 1.7; }
-.navbar { border-bottom: 1px solid var(--am-rule); box-shadow: 0 1px 6px rgba(0,0,0,.04); }
+.navbar { border-bottom: 1px solid #dcdee2; box-shadow: 0 2px 12px rgba(0,0,0,.14); }
+body.quarto-dark .navbar { border-bottom-color: var(--am-rule); box-shadow: 0 2px 12px rgba(0,0,0,.5); }
 .navbar-brand .navbar-title { font-family: "Montserrat", sans-serif; font-weight: 600; }
 h1, h2, h3 { letter-spacing: 0; }
 h2 { border-bottom: none; margin-top: 2.2rem; }
