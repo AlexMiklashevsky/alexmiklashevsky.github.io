@@ -21,7 +21,7 @@
     const filters = (box.dataset.filters || "").split(",").map(s => s.trim()).filter(Boolean);
     const linkCol = head.indexOf(box.dataset.link || "Link");
     const controls = document.createElement("div"); controls.className = "csv-controls";
-    const search = document.createElement("input"); search.type = "search"; search.placeholder = "Search"; search.setAttribute("aria-label", "Search the table");
+    const search = document.createElement("input"); search.type = "search"; search.placeholder = "Filter (name, discipline, region, description)"; search.setAttribute("aria-label", "Search the table");
     controls.appendChild(search);
     const selects = filters.map(name => {
       const col = head.indexOf(name);

@@ -99,8 +99,8 @@ body.quarto-dark { --am-accent-soft: rgba(92, 198, 168, .16); }
 
 /* CSV tables (mailing lists) */
 .csv-controls { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; margin: .5rem 0 1rem; }
-.csv-controls input, .csv-controls select { padding: .4rem .7rem; border: 1px solid var(--am-rule); border-radius: 6px; background: transparent; color: inherit; }
-.csv-controls input { min-width: 16rem; }
+.csv-controls input, .csv-controls select { padding: .45rem .75rem; border: 1px solid var(--am-rule); border-radius: 4px; background: transparent; color: inherit; font-size: 1rem; }
+.csv-controls input { width: 100%; max-width: 28rem; }
 .csv-count { color: var(--am-muted); font-size: .9rem; }
 table.csv { font-size: .95rem; }
 table.csv td a { font-weight: 500; text-decoration: none; }
