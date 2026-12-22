@@ -22,7 +22,7 @@ Acting Professor of Cognitive Neuroscience
 :::
 
 ::: {.aff}
-[University of Potsdam](https://www.uni-potsdam.de/en/pecog/index)
+[University of Potsdam](https://www.uni-potsdam.de/en/cogneuro/people)
 
 [Museum für Naturkunde Berlin](https://winoda.de/en/english/)
 :::
@@ -42,7 +42,7 @@ Acting Professor of Cognitive Neuroscience
 
 I am a cognitive scientist investigating how embodied processes shape human cognition, with a focus on how motor systems, semantics, and attention interact with abstract concepts. My work integrates behavioral experiments with continuous physiological measures, such as grip force or eye tracking, to uncover how the body contributes to understanding language, numbers, space, time, and affective meaning. This research bridges cognitive psychology, linguistics, and embodied cognition, highlighting both shared mechanisms and individual differences in cognitive processing.
 
-I am currently leading the [WiNoDa Knowledge Lab](https://winoda.de/en/english/) at the Natural History Museum in Berlin, where I support interdisciplinary teams in improving scientific data competence and research workflows. I also work as an acting professor of cognitive neuroscience at the [University of Potsdam](https://www.uni-potsdam.de/en/pecog/index).
+I am currently leading the [WiNoDa Knowledge Lab](https://winoda.de/en/english/) at the Natural History Museum in Berlin, where I support interdisciplinary teams in improving scientific data competence and research workflows. I also work as an acting professor of cognitive neuroscience at the [University of Potsdam](https://www.uni-potsdam.de/en/cogneuro/people).
 
 ::: {.two-col}
 ::: {}
