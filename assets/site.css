@@ -125,3 +125,10 @@ body.quarto-dark .grade-scale .gs-labels span { background: #2a2d33; color: #e6e
 @media (max-width: 600px) { .grade-scale { font-size: .72rem; } }
 
 .profile .icons .rg { font-size: .78rem; letter-spacing: -.02em; }
+
+/* Page descriptions are for search engines only, not shown under the title */
+#title-block-header .description { display: none; }
+
+/* Conference list (APA style) */
+.talks li { margin-bottom: .55rem; }
+.orig { display: block; font-size: .88rem; color: var(--am-muted); }
