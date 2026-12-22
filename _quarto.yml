@@ -12,7 +12,7 @@ website:
   title: "Alex Miklashevsky"
   favicon: images/favicon.png
   description: "Cognitive scientist studying embodied cognition, language, and individual differences."
-  site-url: "https://alexmiklashevsky.github.io/"
+  site-url: "https://alex-miklashevsky.com/"
   repo-url: "https://github.com/AlexMiklashevsky/alexmiklashevsky.github.io"
   image: images/portrait.jpg
   open-graph: true

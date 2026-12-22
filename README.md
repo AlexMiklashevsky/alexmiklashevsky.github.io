@@ -1,6 +1,6 @@
 # alexmiklashevsky.github.io
 
-Live site: https://alexmiklashevsky.github.io/
+Live site: https://alex-miklashevsky.com/ (custom domain via IONOS DNS; also reachable at https://alexmiklashevsky.github.io/, which redirects)
 
 Personal academic website of Alex Miklashevsky, built with [Quarto](https://quarto.org) and published on GitHub Pages.
 
