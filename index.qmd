@@ -9,8 +9,11 @@ page-layout: full
 
 ::: {.profile}
 ::: {.avatar}
-<!-- To show a photo: save it as images/portrait.jpg and replace "AM" below with: ![](images/portrait.jpg) -->
-AM
+![](images/portrait.jpg){fig-alt="Portrait of Alex Miklashevsky"}
+:::
+
+::: {.photo-credit}
+Photo: Ernst Kaczynski
 :::
 
 ::: {.name}
