@@ -83,3 +83,12 @@ h2 { border-bottom: none; margin-top: 2.2rem; }
   .two-col { grid-template-columns: 1fr; }
   .cv-entry { grid-template-columns: 1fr; gap: .1rem; }
 }
+
+/* Menu hover: light accent shading */
+:root { --am-accent-soft: rgba(31, 138, 112, .12); }
+body.quarto-dark { --am-accent-soft: rgba(92, 198, 168, .16); }
+.navbar .navbar-nav .nav-link { border-radius: 6px; padding-left: .7rem !important; padding-right: .7rem !important; }
+.navbar .navbar-nav .nav-link:hover, .navbar .navbar-nav .nav-link:focus-visible,
+.navbar .dropdown-menu .dropdown-item:hover, .navbar .dropdown-menu .dropdown-item:focus {
+  background-color: var(--am-accent-soft); color: var(--am-accent);
+}
