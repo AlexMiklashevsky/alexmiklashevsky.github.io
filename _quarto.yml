@@ -36,6 +36,8 @@ website:
             href: students/find-phd-or-postdoc-in-germany.qmd
           - text: "Mailing lists and societies"
             href: students/mailing-lists-societies.qmd
+          - text: "Thesis supervision"
+            href: students/thesis-supervision.qmd
           - text: "Thesis evaluation"
             href: students/thesis-evaluation.qmd
           - text: "Moving on from OSF: GitHub + Zenodo"

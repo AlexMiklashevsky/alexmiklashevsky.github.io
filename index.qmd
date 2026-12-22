@@ -95,6 +95,7 @@ I currently work as an acting professor of cognitive neuroscience at the [Univer
 
 - [How to find a PhD or postdoc position in Germany](students/find-phd-or-postdoc-in-germany.qmd)
 - [Mailing lists and professional societies](students/mailing-lists-societies.qmd)
+- [Thesis supervision: topics and how to apply](students/thesis-supervision.qmd)
 - [How I evaluate theses](students/thesis-evaluation.qmd)
 - [Moving on from OSF: a simple GitHub + Zenodo workflow](students/osf-alternatives.qmd)
 :::
