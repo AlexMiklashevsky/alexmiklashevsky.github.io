@@ -1,0 +1,38 @@
+---
+title: "Contact"
+toc: false
+---
+
+::: {.contact-grid}
+::: {}
+### Email
+
+[armanster31@gmail.com](mailto:armanster31@gmail.com)
+
+Uni Potsdam: [alex.miklashevsky@uni-potsdam.de](mailto:alex.miklashevsky@uni-potsdam.de)
+
+MfN Berlin: [alex.miklashevsky@mfn.berlin](mailto:alex.miklashevsky@mfn.berlin)
+:::
+
+::: {}
+### Postal address
+
+University of Potsdam\
+Karl-Liebknecht-Straße 24\
+14476 Potsdam\
+Germany
+
+[Show on OpenStreetMap](https://www.openstreetmap.org/?mlat=52.407685&mlon=12.974037#map=17/52.407685/12.974037)
+:::
+
+::: {}
+### Profiles
+
+- [ORCID: 0000-0002-2693-5344](https://orcid.org/0000-0002-2693-5344)
+- [Google Scholar](https://scholar.google.com/citations?user=mXGu7LQAAAAJ&hl=en)
+- [OSF](https://osf.io/rmxys/)
+- [GitHub](https://github.com/AlexMiklashevsky)
+- [ResearchGate](https://www.researchgate.net/profile/Alex_Miklashevsky)
+- [LinkedIn](https://www.linkedin.com/in/alex-miklashevsky-56a543171/)
+:::
+:::

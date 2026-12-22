@@ -1,0 +1,285 @@
+# Publications, newest first. One entry per publication.
+# Fields: year, authors, title, venue (journal/book + volume/pages), doi (without https://doi.org/),
+# url (only if there is no DOI), status (e.g., "under review"), note (e.g., language),
+# links: extra links shown as badges (open materials, preprint, data), each with label + url.
+# To add a publication, copy an entry, paste it at the top, and change the fields.
+
+- year: 2026
+  authors: "Lindemann, O., Michirev, A., Can, A. N., Raab, M., & Miklashevsky, A."
+  title: "Decoding cognitive demands: Spontaneous grip force fluctuations during mental arithmetic"
+  venue: "Submitted to Psychological Research"
+  status: "under review"
+
+- year: 2026
+  authors: "Miklashevsky, A., Lindemann, O., & Fischer, M. H."
+  title: "Mind the hands: Holding force tracks cognitive processes"
+  venue: "Submitted to Psychological Research"
+  status: "under review"
+  links:
+    - label: "Preprint"
+      url: "https://doi.org/10.21203/rs.3.rs-7801945/v1"
+    - label: "OSF materials"
+      url: "https://osf.io/v68qh/overview"
+    - label: "Data (DataverseNL)"
+      url: "https://dataverse.nl/dataset.xhtml?persistentId=doi:10.34894/IDJXKW"
+
+- year: 2026
+  authors: "Zona, C. I., Fischer, M. H., & Miklashevsky, A."
+  title: "Grounded, embodied, and situated intelligence in humans and artificial agents"
+  venue: "In S. L. Macrine, J. M. B. Fugate, A. Abdulali, & J. Hughes (Eds.), Embodied intelligence: Multidisciplinary perspectives on natural, artificial, and hybrid systems (pp. 167-182). The MIT Press"
+  doi: "10.7551/mitpress/15999.003.0015"
+
+- year: 2026
+  authors: "Miklashevsky, A., Muraki, E., Frau, F., & Pexman, P."
+  title: "Individual variability in embodied language processing"
+  venue: "In H. Nesi & P. Milin (Eds.), International Encyclopedia of Language and Linguistics (3rd ed., Vol. 13, pp. 201-205). Elsevier"
+  doi: "10.1016/B978-0-323-95504-1.00785-7"
+
+- year: 2025
+  authors: "Kühne, K., Miklashevsky, A., & Malyshevskaya, A."
+  title: "Does the level of temporal demand affect activation of the mental timeline?"
+  venue: "Journal of Cognition, 8(1), 37"
+  doi: "10.5334/joc.448"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/zcwfs/overview"
+
+- year: 2025
+  authors: "Platonova, O., & Miklashevsky, A."
+  title: "Warm and fuzzy: Perceptual semantics can be activated even during shallow lexical processing"
+  venue: "Journal of Experimental Psychology: Learning, Memory, and Cognition, 51(9), 1471"
+  doi: "10.1037/xlm0001429"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/a85h7/overview"
+
+- year: 2025
+  authors: "Pohl, J., & Miklashevsky, A."
+  title: "Vertical and horizontal space-valence associations: A meta-analysis"
+  venue: "Neuroscience & Biobehavioral Reviews, 106054"
+  doi: "10.1016/j.neubiorev.2025.106054"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/kds2a/overview"
+
+- year: 2024
+  authors: "Wiepke, A., Belli, F., Fischer, M. H., & Miklashevsky, A."
+  title: "Embodied learning in virtual reality"
+  venue: "In Virtual Reality in den Geisteswissenschaften: Konzepte, Methoden und interkulturelle Anwendungen (pp. 235-254). Peter Lang"
+  url: "https://www.peterlang.com/document/1302282"
+
+- year: 2024
+  authors: "Miklashevsky, A., Reifegerste, J., García, A. M., Pulvermüller, F., Balota, D. A., Veríssimo, J., & Ullman, M. T."
+  title: "Embodied cognition comes of age: A processing advantage for action words is modulated by aging and the task"
+  venue: "Journal of Experimental Psychology: General, 153(7), 1725-1764"
+  doi: "10.1037/xge0001555"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/6pzxw/overview"
+
+- year: 2023
+  authors: "Malyshevskaya, A., Miklashevsky, A., Fischer, M. H., Scheepers, C., Shtyrov, Y., & Myachykov, A."
+  title: "Keeping track of time: Horizontal spatial biases for hours, days, and months"
+  venue: "Memory & Cognition, 52, 894-908"
+  doi: "10.3758/s13421-023-01508-1"
+
+- year: 2023
+  authors: "Gianelli, C., Kühne, K., Miklashevsky, A., Jeglinski-Mende, M. A., Canessa, N., & Borghi, A. M."
+  title: "COVID-19 and the perceived dangerousness of everyday objects: A behavioral online study in Italy and Germany"
+  venue: "Collabra: Psychology, 9(1), 89171"
+  doi: "10.1525/collabra.89171"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/pzgfx/"
+
+- year: 2023
+  authors: "Laubrock, J., Miklashevsky, A., Kühne, K., Michirev, A., Jeglinski-Mende, M. A., & Felisatti, A."
+  title: "Continuous methods: Eye tracking, hand tracking, and grip force recording"
+  venue: "In Experimental Methods in Embodied Cognition (pp. 49-69). Routledge"
+  url: "https://www.routledge.com/Experimental-Methods-in-Embodied-Cognition-How-Cognitive-Psychologists/Felisatti-Fischer/p/book/9781032269641"
+
+- year: 2023
+  authors: "Miklashevsky, A., & Jeglinski-Mende, M. A."
+  title: "Non-experimental psychological methods: Questionnaires, tests, and rating studies"
+  venue: "In Experimental Methods in Embodied Cognition (pp. 151-165). Routledge"
+  url: "https://www.routledge.com/Experimental-Methods-in-Embodied-Cognition-How-Cognitive-Psychologists/Felisatti-Fischer/p/book/9781032269641"
+
+- year: 2023
+  authors: "Jeglinski-Mende, M. A., Fischer, M. H., & Miklashevsky, A."
+  title: "Below zero? Universal distance effect and situated space and size associations in negative numbers"
+  venue: "Journal of Numerical Cognition, 9(1), 145-161"
+  doi: "10.5964/jnc.6763"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/qys4k/overview"
+
+- year: 2023
+  authors: "Ibáñez, A., Kühne, K., Miklashevsky, A., Monaco, E., Muraki, E., Ranzini, M., Speed, L. J., & Tuena, C."
+  title: "Ecological meanings: A consensus paper on individual differences and contextual influences in embodied language"
+  venue: "Journal of Cognition, 6(1), 59, 1-29"
+  doi: "10.5334/joc.228"
+
+- year: 2022
+  authors: "Kühne, K., Nenaschew, K., & Miklashevsky, A."
+  title: "Space-valence mapping of social concepts: Do we arrange negative and positive ethnic stereotypes from left to right?"
+  venue: "Frontiers in Psychology, 13, 1070177"
+  doi: "10.3389/fpsyg.2022.1070177"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/ft2sj/"
+
+- year: 2022
+  authors: "Miklashevsky, A., Fischer, M. H., & Lindemann, O."
+  title: "Spatial-numerical associations without a motor response? Grip force says ‘Yes’"
+  venue: "Acta Psychologica, 231, 103791"
+  doi: "10.1016/j.actpsy.2022.103791"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/tbqa3/"
+
+- year: 2022
+  authors: "Miklashevsky, A."
+  title: "Catch the star! Spatial information activates the manual motor system"
+  venue: "PLoS ONE, 17(7), e0262510"
+  doi: "10.1371/journal.pone.0262510"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/h6p7m/"
+
+- year: 2021
+  authors: "Wiepke, A., & Miklashevsky, A."
+  title: "Imaginary worlds and their borders: An opinion article"
+  venue: "Frontiers in Psychology, 12, 793764"
+  doi: "10.3389/fpsyg.2021.793764"
+
+- year: 2021
+  authors: "Fischer, M. H., Felisatti, A., Kulkova, E., Mende, M. A., & Miklashevsky, A."
+  title: "Measuring the mathematical mind: Embodied evidence from motor resonance, negative numbers, calculation biases, and emotional priming"
+  venue: "In M. D. Robinson & L. E. Thomas (Eds.), Handbook of Embodied Psychology. Springer"
+  doi: "10.1007/978-3-030-78471-3_7"
+
+- year: 2021
+  authors: "Miklashevsky, A., Kulkova, E., Michirev, A., Mende, M. A., & Bertonatti, M."
+  title: "Book review: Judgment, decision-making, and embodied choices"
+  venue: "Frontiers in Psychology, 12, 665728"
+  doi: "10.3389/fpsyg.2021.665728"
+
+- year: 2021
+  authors: "Miklashevsky, A., Lindemann, O., & Fischer, M. H."
+  title: "The force of numbers: Investigating manual signatures of embodied number processing"
+  venue: "Frontiers in Human Neuroscience, 14, 590508"
+  doi: "10.3389/fnhum.2020.590508"
+  links:
+    - label: "OSF materials"
+      url: "https://osf.io/apzt7/"
+
+- year: 2019
+  authors: "Miklashevsky, A."
+  title: "Words as social tools: The old and the new. Bridging cognition and communication. Comment on „Words as social tools: Language, sociality and inner grounding in abstract concepts“ by Anna M. Borghi et al."
+  venue: "Physics of Life Reviews, 29, 164-165"
+  doi: "10.1016/j.plrev.2019.04.002"
+
+- year: 2019
+  authors: "Bogdanova, O. E., Miklashevsky, A., Bogdanova, E. L., & Soldatenkova, O. B."
+  title: "Academic achievement in math and foreign language: Individual characteristics and gender stereotypes"
+  venue: "Siberian Journal of Psychology, 73, 176-196"
+  doi: "10.17223/17267080/73/11"
+  note: "In Russian [Академические достижения школьников по математике и иностранному языку: индивидуальные характеристики и гендерные стереотипы. Сибирский психологический журнал]"
+
+- year: 2018
+  authors: "Fischer, M. H., Miklashevsky, A., & Shaki, S."
+  title: "Commentary: The developmental trajectory of the operational momentum effect"
+  venue: "Frontiers in Psychology, 9, 2259"
+  doi: "10.3389/fpsyg.2018.02259"
+
+- year: 2018
+  authors: "Miklashevsky, A."
+  title: "Perceptual experience norms for 506 Russian nouns: Modality rating, spatial localization, manipulability, imageability and other variables"
+  venue: "Journal of Psycholinguistic Research, 47(3), 641-661"
+  doi: "10.1007/s10936-017-9548-1"
+
+- year: 2018
+  authors: "Miklashevsky, A."
+  title: "Individual differences in the storage of perceptual semantics: An exploratory study"
+  venue: "Tomsk State University Journal, 436"
+  doi: "10.17223/15617793/436/4"
+  note: "In Russian [Индивидуальные различия хранения перцептивной семантики: поисковое исследование. Вестник Томского государственного университета]"
+
+- year: 2018
+  authors: "Rezanova, Z. I., Nekrasova, E. D., & Miklashevsky, A."
+  title: "Investigation of psycholinguistic and cognitive aspects of language contact in the project „Linguistic and ethnocultural diversity of Southern Siberia in synchrony and diachrony: Interaction of languages and cultures“"
+  venue: "Rusin, 2(52)"
+  url: "http://journals.tsu.ru/rusin/&journal_page=archive&id=1733&article_id=38567"
+  note: "In Russian [Исследование психолингвистических и когнитивных аспектов языкового контактирования в проекте „Языковое и этнокультурное разнообразие Южной Сибири в синхронии и диахронии: Взаимодействие языков и культур“. Русин]"
+
+- year: 2017
+  authors: "Miklashevsky, A., & Fischer, M. H."
+  title: "Commentary: Down with retirement: Implications of embodied cognition for healthy aging"
+  venue: "Frontiers in Psychology, 8, 599"
+  doi: "10.3389/fpsyg.2017.00599"
+
+- year: 2017
+  authors: "Maslennikova, E. P., Feklicheva, I. V., Esipenko, E. A., Sharafieva, K. R., Ismatullina, V. I., Golovin, G. V., Miklashevsky, A., Chipeeva, N. A., & Soldatova, E. L."
+  title: "Vocabulary size as a verbal intelligence measure: Application of an express method to estimate the vocabulary size"
+  venue: "Bulletin of the South Ural State University Series „Psychology“, 10(3), 63-69"
+  doi: "10.14529/psy170306"
+  note: "In Russian [Словарный запас как показатель вербального интеллекта: применение экспресс-методики оценки словарного запаса. Вестник Южно-Уральского государственного университета. Серия: Психология]"
+
+- year: 2017
+  authors: "Miklashevsky, A."
+  title: "About high and low: Spatial semantics of abstract and concrete nouns"
+  venue: "Tomsk State University Journal, 424, 26-34"
+  doi: "10.17223/15617793/424/4"
+  note: "In Russian [О высоком и низком: пространственная семантика абстрактных и конкретных существительных. Вестник Томского государственного университета]"
+
+- year: 2016
+  authors: "Rezanova, Z. I., & Miklashevsky, A."
+  title: "Modelling of the perceptual-based component of language semantics using a psycholinguistic database"
+  venue: "Tomsk State University Journal of Philology, 5(43)"
+  doi: "10.17223/19986645/43/6"
+  note: "In Russian [Моделирование образно-перцептивного компонента языковой семантики при помощи психолингвистической базы данных. Вестник Томского государственного университета. Филология]"
+
+- year: 2015
+  authors: "Janyan, A., Vankov, I., Tsaregorodtseva, O., & Miklashevsky, A."
+  title: "Remember down, look down, read up: Does a word modulate eye trajectory away from remembered location?"
+  venue: "Cognitive Processing, 16(1), 259-263"
+  doi: "10.1007/s10339-015-0718-5"
+
+- year: 2015
+  authors: "Miklashevsky, A."
+  title: "Mental number line and simple addition task: An experimental study with native Russian speakers"
+  venue: "Procedia - Social and Behavioral Sciences, 215, 260-265"
+  doi: "10.1016/j.sbspro.2015.11.632"
+
+- year: 2015
+  authors: "Tsaregorodtseva, O. V., & Miklashevsky, A."
+  title: "Different languages, same sun, and same grass: Do linguistic stimuli influence attention shifts in Russian?"
+  venue: "Procedia - Social and Behavioral Sciences, 215, 279-286"
+  doi: "10.1016/j.sbspro.2015.11.635"
+
+- year: 2015
+  authors: "Miklashevsky, A."
+  title: "The influence of age and gender on verbal vs. visual processing of information: An experimental study"
+  venue: "Tomsk State University Journal, 401, 55-62"
+  doi: "10.17223/15617793/401/8"
+  note: "In Russian [Влияние факторов пола и возраста на процессы вербального vs образного кодирования информации: экспериментальное исследование. Вестник Томского государственного университета]"
+
+- year: 2014
+  authors: "Miklashevsky, A."
+  title: "Verbal associations to visual stimuli: A quantitative analysis"
+  venue: "Language and Culture. Special issue, 3, 12-17"
+  note: "[Язык и культура. Приложение]"
+
+- year: 2014
+  authors: "Miklashevsky, A."
+  title: "Verbal and visual information processing: An experimental study"
+  venue: "Tomsk State University Journal, 383, 56-61"
+  url: "http://journals.tsu.ru/uploads/import/1058/files/383-056.pdf"
+  note: "In Russian [Вербальная и визуальная обработка информации: экспериментальное исследование. Вестник Томского государственного университета]"
+
+- year: 2014
+  authors: "Miklashevsky, A., & Tsaregorodtseva, O. V."
+  title: "Effect of linguistic stimuli on vertical shifts of attention"
+  venue: "The Russian Journal of Cognitive Science, 1(1-2), 31-38"
+  url: "http://www.cogjournal.ru/1/1/index.html"
+  note: "In Russian [Влияние языковых стимулов на вертикальное смещение внимания. Российский журнал когнитивной науки]"

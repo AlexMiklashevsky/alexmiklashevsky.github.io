@@ -1,0 +1,18 @@
+<input class="pub-search" type="search" placeholder="Filter publications (author, title, journal, year)" aria-label="Filter publications" oninput="(function(q){q=q.toLowerCase();document.querySelectorAll('.pub').forEach(function(p){p.style.display=p.textContent.toLowerCase().indexOf(q)>-1?'':'none'});document.querySelectorAll('.pub-year').forEach(function(y){var v=Array.from(y.querySelectorAll('.pub')).some(function(p){return p.style.display!=='none'});y.style.display=v?'':'none'})})(this.value)">
+<% let lastYear = null; let open = false; %>
+<% for (const item of items) { %>
+<% if (item.year !== lastYear) { if (open) { %></div><% } lastYear = item.year; open = true; %>
+<div class="pub-year">
+<h2 id="y<%= item.year %>" class="anchored"><%= item.year %></h2>
+<% } %>
+<div class="pub" <%= metadataAttrs(item) %>>
+<div><%= item.authors %> (<%= item.status ? item.status : item.year %>). <span class="pub-title"><%= item.title %><%= /[?!.]$/.test(item.title) ? "" : "." %></span> <span class="pub-venue"><%= item.venue %>.</span></div>
+<% if (item.note) { %><div class="pub-note"><%= item.note %></div><% } %>
+<div class="badges">
+<% if (item.doi) { %><a class="badge-link doi" href="https://doi.org/<%= item.doi %>">doi:<%= item.doi %></a><% } %>
+<% if (item.url) { %><a class="badge-link" href="<%= item.url %>">Link</a><% } %>
+<% if (item.links) { for (const l of item.links) { %><a class="badge-link open" href="<%= l.url %>"><%= l.label %></a><% } } %>
+</div>
+</div>
+<% } %>
+<% if (open) { %></div><% } %>

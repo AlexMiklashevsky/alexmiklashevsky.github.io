@@ -1,0 +1,72 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Alex Miklashevsky"
+  description: "Cognitive scientist studying embodied cognition, language, and individual differences."
+  site-url: "https://alexmiklashevsky.github.io/alex.miklashevsky.github.io/"
+  repo-url: "https://github.com/AlexMiklashevsky/alex.miklashevsky.github.io"
+  open-graph: true
+  search: true
+  page-navigation: false
+  navbar:
+    left:
+      - text: "Home"
+        href: index.qmd
+      - text: "CV"
+        menu:
+          - text: "Work experience"
+            href: cv/work-experience.qmd
+          - text: "Education and skills"
+            href: cv/education.qmd
+          - text: "Teaching"
+            href: cv/teaching.qmd
+          - text: "Conferences"
+            href: cv/conferences.qmd
+          - text: "Grants and awards"
+            href: cv/grants-and-awards.qmd
+          - text: "Academic self-governance"
+            href: cv/academic-self-governance.qmd
+      - text: "Publications"
+        href: publications.qmd
+      - text: "For students and colleagues"
+        menu:
+          - text: "Find a PhD or postdoc in Germany"
+            href: students/find-phd-or-postdoc-in-germany.qmd
+          - text: "Mailing lists and societies"
+            href: students/mailing-lists-societies.qmd
+          - text: "Thesis evaluation"
+            href: students/thesis-evaluation.qmd
+          - text: "Moving on from OSF: GitHub + Zenodo"
+            href: students/osf-alternatives.qmd
+      - text: "Contact"
+        href: contact.qmd
+  page-footer:
+    left: "© 2026 Alex Miklashevsky"
+    center:
+      - text: "Privacy"
+        href: privacy.qmd
+      - text: "Source on GitHub"
+        href: https://github.com/AlexMiklashevsky/alex.miklashevsky.github.io
+    right:
+      - icon: envelope
+        href: contact.qmd
+        aria-label: Contact
+      - icon: github
+        href: https://github.com/AlexMiklashevsky
+        aria-label: GitHub
+
+format:
+  html:
+    theme:
+      light: [cosmo, assets/theme-light.scss]
+      dark: [cosmo, assets/theme-dark.scss]
+    css: assets/site.css
+    toc: true
+    toc-depth: 2
+    toc-title: "On this page"
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-after-body: _goatcounter.html
+    html-math-method: plain

@@ -1,0 +1,116 @@
+---
+title: "Alex Miklashevsky"
+pagetitle: "Alex Miklashevsky | Cognitive scientist"
+description: "Cognitive scientist investigating how embodied processes shape human cognition: language, numbers, space, time, and affective meaning."
+toc: false
+title-block-banner: false
+page-layout: full
+---
+
+```{=html}
+<style>#title-block-header { display: none; }</style>
+```
+
+::: {.hero}
+::: {}
+::: {.eyebrow}
+Cognitive science · Embodied cognition
+:::
+
+<h1>Alex <span class="accent">Miklashevsky</span></h1>
+
+::: {.roles}
+Acting Professor of Cognitive Neuroscience, University of Potsdam
+
+Scientific Lead, WiNoDa Knowledge Lab, Museum für Naturkunde Berlin
+:::
+
+::: {.buttons}
+[Publications](publications.qmd)
+[CV](cv/work-experience.qmd)
+[Contact](contact.qmd)
+:::
+:::
+
+::: {.portrait}
+<!-- To show a photo: save it as images/portrait.jpg and replace "AM" with: ![](images/portrait.jpg) -->
+AM
+:::
+:::
+
+::: {.bio}
+I am a cognitive scientist investigating how embodied processes shape human cognition, with a focus on how motor systems, semantics, and attention interact with abstract concepts. My work integrates behavioral experiments with continuous physiological measures, such as grip force or eye tracking, to uncover how the body contributes to understanding language, numbers, space, time, and affective meaning. This research bridges cognitive psychology, linguistics, and embodied cognition, highlighting both shared mechanisms and individual differences in cognitive processing.
+
+I am currently leading the [WiNoDa Knowledge Lab](https://winoda.de/en/english/) at the Natural History Museum in Berlin, where I support interdisciplinary teams in improving scientific data competence and research workflows. I also work as an acting professor of cognitive neuroscience at the [University of Potsdam](https://www.uni-potsdam.de/en/pecog/index).
+:::
+
+::: {.link-row}
+[ORCID](https://orcid.org/0000-0002-2693-5344)
+[Google Scholar](https://scholar.google.com/citations?user=mXGu7LQAAAAJ&hl=en)
+[OSF](https://osf.io/rmxys/)
+[GitHub](https://github.com/AlexMiklashevsky)
+[ResearchGate](https://www.researchgate.net/profile/Alex_Miklashevsky)
+[LinkedIn](https://www.linkedin.com/in/alex-miklashevsky-56a543171/)
+[Video (YouTube)](https://www.youtube.com/watch?v=1y4xUDpn764)
+:::
+
+::: {.section-band}
+::: {.eyebrow}
+Research
+:::
+
+## Core research themes {.unnumbered style="margin-top:0"}
+
+::: {.theme-grid}
+::: {.theme-card}
+[01]{.num}
+
+### Embodied semantics
+
+Understanding how meaning is grounded in sensory and motor systems, for concrete and abstract concepts (e.g., time, valence, numbers).
+:::
+
+::: {.theme-card}
+[02]{.num}
+
+### Motor contribution to cognition
+
+How motor system signatures (e.g., grip force changes) reveal cognitive processing during perception, language, and numerical tasks.
+:::
+
+::: {.theme-card}
+[03]{.num}
+
+### Spatial and numerical cognition
+
+How spatial attention and body-based representations relate to number understanding and mapping.
+:::
+
+::: {.theme-card}
+[04]{.num}
+
+### Individual differences
+
+How individual cognitive profiles moderate embodied effects, emphasizing variation across participants.
+:::
+
+::: {.theme-card}
+[05]{.num}
+
+### Methods and quantitative approaches
+
+Classic psycholinguistic and behavioral techniques combined with continuous physiological signals and statistical modeling (LMMs, PCA, factor analysis), mainly in R.
+:::
+:::
+:::
+
+::: {.eyebrow}
+For students and colleagues
+:::
+
+## Guides and resources {.unnumbered style="margin-top:0"}
+
+- [How to find a PhD or postdoc position in Germany](students/find-phd-or-postdoc-in-germany.qmd)
+- [Mailing lists and professional societies](students/mailing-lists-societies.qmd)
+- [How I evaluate theses](students/thesis-evaluation.qmd)
+- [Moving on from OSF: a simple GitHub + Zenodo workflow](students/osf-alternatives.qmd)

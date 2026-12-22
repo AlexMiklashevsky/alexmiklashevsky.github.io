@@ -1,0 +1,165 @@
+/* ------------------------------------------------------------------
+   Fonts: self-hosted (no requests to Google or other font services)
+   ------------------------------------------------------------------ */
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("fonts/inter-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("fonts/inter-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("fonts/inter-cyrillic-wght-normal.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Inter Tight"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("fonts/inter-tight-latin-wght-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Inter Tight"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("fonts/inter-tight-latin-ext-wght-normal.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Inter Tight"; font-style: normal; font-weight: 100 900; font-display: swap;
+  src: url("fonts/inter-tight-cyrillic-wght-normal.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+
+/* ------------------------------------------------------------------
+   Colors used by the custom blocks below (light, then dark)
+   ------------------------------------------------------------------ */
+:root {
+  --am-accent: #2446c7;
+  --am-accent-2: #6d4bd1;
+  --am-muted: #5b6170;
+  --am-surface: #f6f6f3;
+  --am-card: #ffffff;
+  --am-border: #e3e4e8;
+}
+body.quarto-dark {
+  --am-accent: #8aa2ff;
+  --am-accent-2: #b9a6ff;
+  --am-muted: #a3a9b8;
+  --am-surface: #151821;
+  --am-card: #171a23;
+  --am-border: #2a2e3a;
+}
+
+body { font-feature-settings: "cv11", "ss01"; line-height: 1.65; }
+h1, h2, h3, .title { letter-spacing: -0.02em; }
+h1.title { font-size: 2.4rem; }
+h2 { margin-top: 2.2rem; }
+.navbar { border-bottom: 1px solid var(--am-border); }
+.navbar-brand .navbar-title { font-family: "Inter Tight", sans-serif; font-weight: 800; letter-spacing: -0.01em; }
+
+/* Small label above a heading, with a short accent line */
+.eyebrow {
+  display: flex; align-items: center; gap: .6rem;
+  font-size: .78rem; font-weight: 650; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--am-muted); margin-bottom: .6rem;
+}
+.eyebrow::before { content: ""; width: 28px; height: 2px; background: var(--am-accent); border-radius: 2px; }
+
+/* ------------------------------------------------------------------
+   Home page
+   ------------------------------------------------------------------ */
+.hero {
+  display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 3rem;
+  align-items: center; padding: 1.5rem 0 2.5rem;
+}
+.hero h1 { font-size: clamp(2.3rem, 5vw, 3.4rem); font-weight: 800; line-height: 1.05; margin: 0 0 .8rem; }
+.hero .accent {
+  background: linear-gradient(90deg, var(--am-accent), var(--am-accent-2));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.hero .roles { font-size: 1.08rem; color: var(--am-muted); margin-bottom: 1.2rem; }
+.hero .roles p { margin: 0 0 .2rem; }
+.hero .buttons a {
+  display: inline-block; margin: .3rem .5rem .3rem 0; padding: .55rem 1.1rem;
+  border-radius: 999px; font-weight: 600; text-decoration: none;
+  border: 1px solid var(--am-accent); color: var(--am-accent);
+}
+.hero .buttons a:first-child { background: var(--am-accent); color: #fff; }
+body.quarto-dark .hero .buttons a:first-child { color: #0f1117; }
+.hero .buttons a:hover { opacity: .85; }
+
+.portrait {
+  width: 260px; height: 260px; border-radius: 24px; overflow: hidden;
+  background: linear-gradient(135deg, var(--am-accent), var(--am-accent-2));
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; font-family: "Inter Tight", sans-serif; font-weight: 800; font-size: 4.5rem;
+}
+.portrait img { width: 100%; height: 100%; object-fit: cover; margin: 0; }
+
+.bio { font-size: 1.07rem; max-width: 52rem; }
+
+.section-band { background: var(--am-surface); border-radius: 18px; padding: 2rem 2rem 1.2rem; margin: 2.5rem 0; }
+
+.theme-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: 1rem; margin-top: 1.2rem;
+}
+.theme-card {
+  background: var(--am-card); border: 1px solid var(--am-border); border-radius: 14px;
+  padding: 1.2rem 1.2rem .6rem; transition: transform .15s ease, box-shadow .15s ease;
+}
+.theme-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(20, 30, 60, .08); }
+.theme-card .num { font-family: "Inter Tight", sans-serif; font-weight: 800; color: var(--am-accent); font-size: .95rem; }
+.theme-card h3 { font-size: 1.1rem; margin: .3rem 0 .5rem; }
+.theme-card p { font-size: .95rem; color: var(--am-muted); }
+
+.link-row { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.link-row a {
+  padding: .35rem .85rem; border: 1px solid var(--am-border); border-radius: 999px;
+  text-decoration: none; font-size: .92rem; background: var(--am-card);
+}
+.link-row a:hover { border-color: var(--am-accent); }
+
+/* ------------------------------------------------------------------
+   CV timeline entries
+   ------------------------------------------------------------------ */
+.cv-entry {
+  display: grid; grid-template-columns: 7.5rem minmax(0, 1fr); gap: 1.2rem;
+  padding: .9rem 0; border-bottom: 1px solid var(--am-border);
+}
+.cv-entry .when { font-family: "Inter Tight", sans-serif; font-weight: 700; color: var(--am-accent); }
+.cv-entry .what p { margin: 0; }
+.cv-entry .what p:first-child { font-weight: 650; }
+.cv-entry .what p + p { color: var(--am-muted); }
+
+.skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.skill-grid > div {
+  background: var(--am-surface); border-radius: 12px; padding: 1rem 1.1rem .4rem;
+}
+.skill-grid h4 { font-size: .95rem; margin-top: 0; }
+.skill-grid ul { padding-left: 1.1rem; font-size: .95rem; }
+
+/* ------------------------------------------------------------------
+   Publications
+   ------------------------------------------------------------------ */
+.pub-year { margin-top: 2rem; }
+.pub { padding: .7rem 0; border-bottom: 1px solid var(--am-border); }
+.pub .pub-title { font-weight: 650; }
+.pub .pub-venue { font-style: italic; }
+.pub .pub-note { color: var(--am-muted); font-size: .92rem; }
+.badges { margin-top: .35rem; display: flex; flex-wrap: wrap; gap: .35rem; }
+.badge-link {
+  display: inline-block; margin: 0 .35rem .35rem 0;
+  font-size: .78rem; font-weight: 600; padding: .12rem .55rem; border-radius: 999px;
+  border: 1px solid var(--am-border); text-decoration: none; background: var(--am-card);
+}
+.badge-link.doi { border-color: var(--am-accent); }
+.badge-link.open { border-color: #2e9d6a; color: #2e9d6a; }
+.pub-search {
+  width: 100%; max-width: 28rem; padding: .5rem .8rem; border-radius: 10px;
+  border: 1px solid var(--am-border); background: var(--am-card); color: inherit; margin: .5rem 0 1rem;
+}
+
+/* ------------------------------------------------------------------
+   Misc
+   ------------------------------------------------------------------ */
+.callout { border-radius: 12px; }
+.contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.contact-grid > div { background: var(--am-surface); border-radius: 12px; padding: 1.1rem 1.2rem .4rem; }
+.contact-grid h3 { font-size: 1rem; margin-top: 0; }
+
+@media (max-width: 800px) {
+  .hero { grid-template-columns: 1fr; gap: 1.5rem; }
+  .portrait { width: 160px; height: 160px; font-size: 3rem; order: -1; }
+  .cv-entry { grid-template-columns: 1fr; gap: .2rem; }
+  .section-band { padding: 1.4rem 1.1rem .8rem; }
+}

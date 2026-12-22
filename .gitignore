@@ -47,3 +47,11 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+/.quarto/
+**/*.quarto_ipynb
+
+# Quarto
+/_site/
+/.quarto/
+**/*.quarto_ipynb

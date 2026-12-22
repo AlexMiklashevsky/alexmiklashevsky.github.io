@@ -1,0 +1,84 @@
+---
+title: "Work experience"
+toc: false
+---
+
+::: {.cv-entry}
+[since 2026]{.when}
+
+::: {.what}
+Acting Professor of Cognitive Neuroscience
+
+University of Potsdam
+:::
+:::
+
+::: {.cv-entry}
+[since 2024]{.when}
+
+::: {.what}
+Scientific Lead of the [WiNoDa Knowledge Lab](https://winoda.de/en/english/)
+
+Museum für Naturkunde Berlin, Leibniz Institute for Evolution and Biodiversity Science, Berlin
+:::
+:::
+
+::: {.cv-entry}
+[2024-2025]{.when}
+
+::: {.what}
+Visiting scientist
+
+Potsdam Embodied Cognition Group, University of Potsdam
+:::
+:::
+
+::: {.cv-entry}
+[2023-2024]{.when}
+
+::: {.what}
+Lecturer, postdoctoral researcher
+
+Brain Language Laboratory, Free University of Berlin
+:::
+:::
+
+::: {.cv-entry}
+[2017-2023]{.when}
+
+::: {.what}
+Postdoctoral researcher
+
+Potsdam Embodied Cognition Group, University of Potsdam
+:::
+:::
+
+::: {.cv-entry}
+[2014-2018]{.when}
+
+::: {.what}
+Researcher, coordinator of research projects
+
+International Centre for Research in Human Development, Tomsk State University
+:::
+:::
+
+::: {.cv-entry}
+[2014-2017]{.when}
+
+::: {.what}
+Assistant lecturer
+
+Philological Faculty, Tomsk State University
+:::
+:::
+
+::: {.cv-entry}
+[2013-2014]{.when}
+
+::: {.what}
+Secondary school teacher
+
+Tomsk Public School No. 40
+:::
+:::

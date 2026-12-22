@@ -1,0 +1,208 @@
+---
+title: "Education and skills"
+---
+
+## Education
+
+::: {.cv-entry}
+[2024]{.when}
+
+::: {.what}
+Ph.D. in Cognitive Science
+
+University of Potsdam
+:::
+:::
+
+::: {.cv-entry}
+[2018]{.when}
+
+::: {.what}
+Ph.D. in Linguistics
+
+Tomsk State University
+:::
+:::
+
+::: {.cv-entry}
+[2015]{.when}
+
+::: {.what}
+M.A. in Cognitive Linguistics
+
+Tomsk State University
+:::
+:::
+
+::: {.cv-entry}
+[2015]{.when}
+
+::: {.what}
+Translator of German Language (additional education)
+
+Tomsk State University
+:::
+:::
+
+::: {.cv-entry}
+[2013]{.when}
+
+::: {.what}
+B.A. in Philology
+
+Tomsk State University
+:::
+:::
+
+## Further training and workshops
+
+### Research
+
+- EEG Bootcamp "Mobile Brain-Computer Interface: Challenges, Opportunities, and Paradigms" (University of Potsdam & ANT Neuro, 2026)
+- Hyperscanning with Mobile EEG Workshop – Demonstration and Data Acquisition of Multiple Participants in Social Contexts (TeaP 2024, University of Regensburg, 2024)
+- Preregistration in Psychology - A Hands-On Workshop (TeaP 2023, University of Trier, 2023)
+- Introduction to ERPs (workshop organized by the collaborative research center "Limits of Variability in Language", University of Potsdam, 2022)
+- Data Documentation in Psychology Using DataWiz (workshop, University of Potsdam, 2022)
+- Freedom and Justice: Representing Abstract Concepts (seminar on computational modeling, University of Potsdam, 2021/22, attendance)
+- 2nd Online Cognitive and Affective Neurophysiology Summer School: Acquisition, processing, and analysis of EEG signal (organized by the Laboratory of Neuropsychophysiology, University of Porto, online, 2021)
+- Reproducibility in Scientific Publications (Potsdam Graduate School, 2021)
+- New/Fresh Perspectives on Abstract Concepts (BALLAB & TRAINCREASE Symposium, 2021)
+- Learning from Humanoid AI: Motivational, Social & Cognitive Perspectives (International workshop, 2019)
+- Brain Dynamics of Cognitive and Affective Processes: Basic Principles and Application of the EEG (seminar, University of Potsdam, 2019, attendance)
+- The semantics and pragmatics of gradable adjectives: Integrating perspectives from linguistic theory, psycholinguistics and modeling (XPrag-ADJ19) (Cologne, 2019)
+- Cross-domain semantic priming – language and arithmetic (International workshop, Potsdam, Germany, 2018)
+- Summer School "Infant Studies On Language Development in Europe (ISOLDE)" (Potsdam, Germany, 2018)
+- IMPRS Conference: Interdisciplinary Approaches in the Language Sciences (International Max Planck Research School for Language Sciences, Nijmegen, 2018)
+- 60th Conference of Experimental Psychologists TeaP 2018 (Marburg, 2018)
+- AI Love You: Developments in Human-Robot Intimate Relationships (International workshop, Potsdam, 2017)
+- 20th Conference of the European Society for Cognitive Psychology (ESCoP) (Potsdam, 2017)
+- Cognitive Science – Embodied Cognition (lecture and seminar, University of Potsdam, 2016-2017, attendance)
+- Abstract Concepts: Structure, Processing and Modeling (Amsterdam, Netherlands, 2016)
+- Einstein Center for Neurosciences Berlin - Opening Symposium (Berlin, Germany, 2016)
+
+### Scientific management and career
+
+- Impulses for leadership in science [Impulse zur Führung in der Wissenschaft] (Potsdam Graduate School, 2026)
+- Industry Career Paths with a Cognitive Science or Linguistics PhD (The Society for Human Sentence Processing, online workshop, 2024)
+- Career Opportunities at the EU [Karrieremöglichkeiten bei der EU] (Free University of Berlin, online workshop, 2024)
+- Career Paths of Three AI Experts From University Research, Industry, and a Start-up (workshop organized by the joint university initiative K.I.E.Z. (Artificial Intelligence Entrepreneurship Center), online, 2023)
+- Career Pivot Blueprint (Cerebrum Hub, online course, 2023)
+- Discover your resilience (workshop, Young Entrepreneurs in Science, 2023)
+- Rights and obligations of a (tenure track) professorship [Rechte & Pflichten einer (Qualifizierungs-) Professur] (Potsdam Graduate School, 2021)
+- Micropolitics in Science [Haifischbecken und Goldfischteiche – Mikropolitik in der Wissenschaft] (Career Talk, Potsdam Graduate School, 2021)
+- Career navigation – Klarheit der Frage: Was will ich und wie komme ich dorthin? (Career strategies: What do I want and how do I get there?, Potsdam Graduate School, 2021)
+- Karrierestrategien und Laufbahnplanung (Career strategies and career planning, Potsdam Graduate School, 2021)
+- From PhD to Innovator (Young Entrepreneurs in Science and UP Transfer workshop, 2021)
+- Tenure-Track-Abende 2021 (Tenure Track Evenings 2021)
+- Von der Idee zum Geschäftsmodell für Nicht-Ökonom*innen (From the idea to the business model for non-economists, Potsdam Transfer, 2021)
+- Erstes Vorsingen? Bewerben auf Professuren (First Audition? Applying for Professorships, in German, Potsdam Graduate School, 2021)
+- Diversity-Kompetenz als Lehr- und Forschungshaltung? Perspektivenvielfalt in der praktischen Umsetzung (Diversity competence as a teaching and research attitude? Variety of perspectives in practical implementation, Career Talk, PoGS, 2021)
+- Führung in der Wissenschaft – So kann es gelingen (Leadership in Science - How It Can Succeed, Potsdam Graduate School, 2021)
+- Agiles Projektmanagement (Agile Project Management, Potsdam Graduate School, 2021)
+- Potential Check (Potsdam Graduate School, 2020)
+
+### Science communication
+
+- Open Science & Public Engagement Training (Fachhochschule Potsdam & Berlin School of Public Engagement and Open Science, 2024)
+- Workshop Dealing with Hostility Towards Science in Public Communication (Berlin School of Public Engagement and Open Science, Berlin, 2024)
+- The voice as a key working tool in science - Strategies for a strong, healthy and resilient voice for postdoctoral researchers (Berlin University Alliance, 2024)
+- Wissenschaftliche Politikberatung (Scientific Policy Advice, Potsdam Graduate School, 2023)
+- Krisenkommunikation (Crisis Communication, Potsdam Graduate School, 2023)
+- Medientraining (Media Training, Potsdam Graduate School, 2023)
+- Risikokommunikation (Risk Communication, Potsdam Graduate School, 2023)
+- Wissenschaft visualisieren (Visualizing Science, Potsdam Graduate School, 2023)
+- NaWik E-Learning-Kurs "Wissenschaft. Verständlich. Schreiben." (e-learning course "Science. Understandable. Writing.", NaWik, 2022-2023)
+- Online-Journalismus und digitales Storytelling (Online Journalism and Digital Storytelling, Potsdam Graduate School, 2022)
+- Social Media für die Wissenschaftskommunikation - Wie ich (meine) Forschung präsentieren kann (Social Media for Science Communication - How I Can Present (My) Research, Potsdam Graduate School, 2022)
+- Strategische Wissenschaftskommunikation (Strategic Science Communication, Potsdam Graduate School, 2022)
+- Grant Proposal Writing (networking workshop for PhDs and postdocs organized by the research focus Cognitive Sciences, University of Potsdam, 2022)
+- Medientraining (Media Training, Potsdam Graduate School, 2021)
+- Grant Proposal Writing (Potsdam Graduate School, 2021)
+- English for Academics (Potsdam Graduate School, University of Potsdam, 2018)
+- Academic Writing for Publications (Tomsk State University, 2014)
+- Academic English (Tomsk State University, 2014)
+
+### Software and statistics
+
+- SODa WissKI Training (ontology-based research data modelling) (online, 2026)
+- 2026 KI-Kenntnisnachweis Museum für Naturkunde Berlin / Thimera Consulting - Meier & Henkel GbR [2026 AI Proficiency Certificate Museum für Naturkunde Berlin]
+- Interactive Visualizations, Web Development, and using AI for coding (online workshop by the HeFDI Code School Basic Track, 2026)
+- Fundamentals of Deep Learning (NVIDIA Deep Learning Institute, online, 2025)
+- Bayesian Statistics in JASP (online workshop organized by Dr. J.B. van Doorn, University of Amsterdam, 2022)
+- Power Analysis (online workshop organized by the Potsdam Embodied Cognition Group, 2021)
+- Programming in MATLAB (seminar, University of Potsdam, 2016-2017)
+- Statistical methods in Humanities (Tomsk State University, 2015)
+- E-Prime experiment generator program (Tomsk State University, 2013)
+
+### Teaching
+
+- Moodle in educational processes (Tomsk State University, 2016)
+- Development of linguistic competences of a university lecturer (Tomsk State University, 2015)
+
+### Other training
+
+- Regulierungsebenen von ChatGPT effektiv gestalten: Maximierung von Chancen, Minimierung von Risiken? (Effectively designing regulatory levels of ChatGPT: Maximizing opportunities, minimizing risks?, online workshop organized by the Heinrich Böll Foundation, 2023)
+- Kollege ChatGPT - Wie arbeiten wir zukünftig? (A colleague ChatGPT - How do we work in the future?, online workshop organized by the Heinrich Böll Foundation, 2023)
+- Deutsch als Fremdsprache - B2 (German as a foreign language - B2, Volkhochschule Potsdam, Potsdam, 2019)
+
+## Software skills
+
+::: {.skill-grid}
+::: {}
+#### Experiment builders and survey services
+
+- OpenSesame
+- E-Prime
+- Gorilla
+- SoSci Survey
+- Google Forms
+- QuestionPro
+:::
+
+::: {}
+#### Data processing and visualization
+
+- R
+- Python
+- SPSS
+- STATISTICA
+- JASP
+- G*Power
+:::
+
+::: {}
+#### MS Office
+
+- Word
+- Excel
+- PowerPoint
+- Publisher
+- Access
+:::
+
+::: {}
+#### Audio editing
+
+- Audacity
+:::
+
+::: {}
+#### Websites and educational services
+
+- Google Sites
+- WordPress
+- TYPO3
+- Moodle
+- Blackboard
+- SONA System
+:::
+:::
+
+## Language skills
+
+| Language  | Level                |
+|-----------|----------------------|
+| Russian   | Native speaker       |
+| English   | C1                   |
+| German    | TDN 5 / C1.2         |
+| Bulgarian | A2                   |
