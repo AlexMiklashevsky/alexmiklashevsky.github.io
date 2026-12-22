@@ -106,3 +106,9 @@ body.quarto-dark { --am-accent-soft: rgba(92, 198, 168, .16); }
 table.csv { font-size: .95rem; }
 table.csv td a { font-weight: 500; text-decoration: none; }
 table.csv td a:hover { text-decoration: underline; }
+
+/* Resources page */
+.resource-card { border: 1px solid var(--am-rule); border-left: 3px solid var(--am-accent); border-radius: 6px; padding: 1.2rem 1.4rem .6rem; margin: 1.5rem 0; }
+.resource-card h3 { margin-top: 0; }
+.resource-card .btn { margin: .2rem .5rem .8rem 0; }
+.resource-card .btn-primary { color: #fff; }

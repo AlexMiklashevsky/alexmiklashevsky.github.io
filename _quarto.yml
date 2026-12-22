@@ -34,6 +34,8 @@ website:
             href: cv/academic-self-governance.qmd
       - text: "Publications"
         href: publications.qmd
+      - text: "Resources"
+        href: resources.qmd
       - text: "For students and colleagues"
         menu:
           - text: "Find a PhD or postdoc in Germany"

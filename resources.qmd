@@ -1,0 +1,17 @@
+---
+title: "Resources"
+toc: false
+---
+
+Open research resources I develop together with colleagues. They are work in progress: feedback and suggestions are welcome.
+
+::: {.resource-card}
+### Sensorimotor word norms: An overview
+
+An overview of published sensorimotor rating norms for words across languages: perceptual strength and sensory experience, perceptual features, bodily involvement, specific body parts (effectors), manipulability and body-object interaction. The web page offers an interactive citation network, a filterable table of datasets and rating scales, help for planning a new rating study, and a full reference list. All data are openly available.
+
+**How to cite:** Miklashevsky, A., Ulianova, T., & Platonova, O. (in prep.). *Sensorimotor word norms: An overview*. <https://github.com/AlexMiklashevsky/sensorimotor-word-norms>
+
+[Open the overview](https://alexmiklashevsky.github.io/sensorimotor-word-norms/){.btn .btn-primary}
+[Data and code on GitHub](https://github.com/AlexMiklashevsky/sensorimotor-word-norms){.btn .btn-outline-primary}
+:::
