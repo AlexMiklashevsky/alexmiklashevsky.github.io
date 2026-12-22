@@ -132,3 +132,13 @@ body.quarto-dark .grade-scale .gs-labels span { background: #2a2d33; color: #e6e
 /* Conference list (APA style) */
 .talks li { margin-bottom: .55rem; }
 .orig { display: block; font-size: .88rem; color: var(--am-muted); }
+
+/* Filter fields: stronger contrast in both themes */
+.pub-search, .csv-controls input, .csv-controls select {
+  border: 1px solid #9aa0a8 !important; background: #fff !important; color: #212529 !important; }
+.pub-search::placeholder, .csv-controls input::placeholder { color: #5f646b; opacity: 1; }
+.pub-search:focus, .csv-controls input:focus, .csv-controls select:focus {
+  outline: none; border-color: var(--am-accent) !important; box-shadow: 0 0 0 3px var(--am-accent-soft); }
+body.quarto-dark .pub-search, body.quarto-dark .csv-controls input, body.quarto-dark .csv-controls select {
+  border-color: #6b717b !important; background: #2b2f36 !important; color: #e8eaee !important; }
+body.quarto-dark .pub-search::placeholder, body.quarto-dark .csv-controls input::placeholder { color: #a9aeb6; }
