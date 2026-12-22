@@ -14,7 +14,9 @@ website:
   description: "Cognitive scientist studying embodied cognition, language, and individual differences."
   site-url: "https://alexmiklashevsky.github.io/"
   repo-url: "https://github.com/AlexMiklashevsky/alexmiklashevsky.github.io"
+  image: images/portrait.jpg
   open-graph: true
+  twitter-card: true
   search: true
   page-navigation: false
   navbar:
