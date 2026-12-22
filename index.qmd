@@ -34,7 +34,8 @@ Acting Professor of Cognitive Neuroscience
 
 ::: {.icons}
 [<i class="bi bi-envelope-fill"></i>](contact.qmd){aria-label="Contact"}
-[iD](https://orcid.org/<span style="white-space:nowrap">0000-0002</span>-<span style="white-space:nowrap">2693-5344</span>){.orcid aria-label="ORCID"}
+[iD](https://orcid.org/0000-0002-2693-5344){.orcid aria-label="ORCID"}
+[RG](https://www.researchgate.net/profile/Alex_Miklashevsky){.orcid .rg aria-label="ResearchGate"}
 [<i class="bi bi-mortarboard-fill"></i>](https://scholar.google.com/citations?user=mXGu7LQAAAAJ&hl=en){aria-label="Google Scholar"}
 [<i class="bi bi-github"></i>](https://github.com/AlexMiklashevsky){aria-label="GitHub"}
 [<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/alex-miklashevsky-56a543171/){aria-label="LinkedIn"}

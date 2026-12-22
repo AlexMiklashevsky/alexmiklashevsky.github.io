@@ -123,3 +123,5 @@ table.csv td a:hover { text-decoration: underline; }
 .grade-scale .gs-labels span { background: #fff; }
 body.quarto-dark .grade-scale .gs-labels span { background: #2a2d33; color: #e6e8ee; }
 @media (max-width: 600px) { .grade-scale { font-size: .72rem; } }
+
+.profile .icons .rg { font-size: .78rem; letter-spacing: -.02em; }
