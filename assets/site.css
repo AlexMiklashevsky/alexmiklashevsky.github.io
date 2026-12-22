@@ -47,7 +47,8 @@ h2 { border-bottom: none; margin-top: 2.2rem; }
 .edu li .bi { position: absolute; left: 0; top: .05rem; color: var(--am-muted); }
 .edu .small { display: block; font-size: .85rem; color: var(--am-muted); }
 
-.recent-pub { margin-bottom: 1rem; line-height: 1.45; }
+.recent-pub { background: var(--am-soft); border-left: 3px solid var(--am-accent); border-radius: 6px; padding: .8rem 1rem; margin-bottom: .9rem; line-height: 1.45; }
+.recent-pub .pub-title { font-weight: 500; margin-bottom: .3rem; }
 .recent-meta { font-size: .9rem; color: var(--am-muted); margin-top: .15rem; }
 .home-section.two-col h2 { margin-top: .5rem; font-size: 1.5rem; }
 .home-section { border-top: 1px solid var(--am-rule); margin-top: 3rem; padding-top: 1rem; }
