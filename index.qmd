@@ -27,12 +27,11 @@ Acting Professor of Cognitive Neuroscience
 ::: {.aff}
 [University of Potsdam](https://www.uni-potsdam.de/en/cogneuro/people)
 
-[Museum für Naturkunde Berlin](https://winoda.de/en/english/)
 :::
 
 ::: {.icons}
 [<i class="bi bi-envelope-fill"></i>](contact.qmd){aria-label="Contact"}
-[iD](https://orcid.org/0000-0002-2693-5344){.orcid aria-label="ORCID"}
+[iD](https://orcid.org/<span style="white-space:nowrap">0000-0002</span>-<span style="white-space:nowrap">2693-5344</span>){.orcid aria-label="ORCID"}
 [<i class="bi bi-mortarboard-fill"></i>](https://scholar.google.com/citations?user=mXGu7LQAAAAJ&hl=en){aria-label="Google Scholar"}
 [<i class="bi bi-github"></i>](https://github.com/AlexMiklashevsky){aria-label="GitHub"}
 [<i class="bi bi-linkedin"></i>](https://www.linkedin.com/in/alex-miklashevsky-56a543171/){aria-label="LinkedIn"}
@@ -45,7 +44,7 @@ Acting Professor of Cognitive Neuroscience
 
 I am a cognitive scientist investigating how embodied processes shape human cognition, with a focus on how motor systems, semantics, and attention interact with abstract concepts. My work integrates behavioral experiments with continuous physiological measures, such as grip force or eye tracking, to uncover how the body contributes to understanding language, numbers, space, time, and affective meaning. This research bridges cognitive psychology, linguistics, and embodied cognition, highlighting both shared mechanisms and individual differences in cognitive processing.
 
-I am currently leading the [WiNoDa Knowledge Lab](https://winoda.de/en/english/) at the Natural History Museum in Berlin, where I support interdisciplinary teams in improving scientific data competence and research workflows. I also work as an acting professor of cognitive neuroscience at the [University of Potsdam](https://www.uni-potsdam.de/en/cogneuro/people).
+I currently work as an acting professor of cognitive neuroscience at the [University of Potsdam](https://www.uni-potsdam.de/en/cogneuro/people). From 2024 to 2026, I led the [WiNoDa Knowledge Lab](https://winoda.de/en/english/) at the Natural History Museum in Berlin, where I supported interdisciplinary teams in improving scientific data competence and research workflows.
 
 ::: {.two-col}
 ::: {}
@@ -59,12 +58,15 @@ I am currently leading the [WiNoDa Knowledge Lab](https://winoda.de/en/english/)
 :::
 
 ::: {}
-### Education
+### Positions
 
 ::: {.edu}
-- <i class="bi bi-mortarboard-fill"></i>Ph.D. in Cognitive Science, 2024 [University of Potsdam]{.small}
-- <i class="bi bi-mortarboard-fill"></i>Ph.D. in Linguistics, 2018 [Tomsk State University]{.small}
-- <i class="bi bi-mortarboard-fill"></i>M.A. in Cognitive Linguistics, 2015 [Tomsk State University]{.small}
+- <i class="bi bi-briefcase-fill"></i>Acting Professor of Cognitive Neuroscience, since 2026 [University of Potsdam]{.small}
+- <i class="bi bi-briefcase-fill"></i>Scientific Lead, WiNoDa Knowledge Lab, <span style="white-space:nowrap">2024-2026</span> [Museum für Naturkunde Berlin]{.small}
+- <i class="bi bi-briefcase-fill"></i>Lecturer, postdoctoral researcher, <span style="white-space:nowrap">2023-2024</span> [Brain Language Laboratory, Free University of Berlin]{.small}
+- <i class="bi bi-briefcase-fill"></i>Postdoctoral researcher, <span style="white-space:nowrap">2017-2023</span> [Potsdam Embodied Cognition Group, University of Potsdam]{.small}
+
+[Full CV](cv/work-experience.qmd)
 :::
 :::
 :::

@@ -14,7 +14,7 @@ University of Potsdam
 :::
 
 ::: {.cv-entry}
-[since 2024]{.when}
+[2024-2026]{.when}
 
 ::: {.what}
 Scientific Lead of the [WiNoDa Knowledge Lab](https://winoda.de/en/english/)

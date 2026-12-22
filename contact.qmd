@@ -10,8 +10,6 @@ toc: false
 [armanster31@gmail.com](mailto:armanster31@gmail.com)
 
 Uni Potsdam: [alex.miklashevsky@uni-potsdam.de](mailto:alex.miklashevsky@uni-potsdam.de)
-
-MfN Berlin: [alex.miklashevsky@mfn.berlin](mailto:alex.miklashevsky@mfn.berlin)
 :::
 
 ::: {}
