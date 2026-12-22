@@ -54,6 +54,8 @@ I currently work as an acting professor of cognitive neuroscience at the [Univer
 
 Together with colleagues, I am building an open [overview of sensorimotor word norms](https://alexmiklashevsky.github.io/sensorimotor-word-norms/) across languages (see [Resources](resources.qmd)).
 
+An [interview with the Potsdam Graduate School](https://www.uni-potsdam.de/de/nachrichten/detail/2026-07-28-von-der-literaturwissenschaft-zur-neuroscience-alex-miklashevsky-ist-forschungsgruppenleiter-am-museum-fuer-naturkunde-und-vertretungsprofessor-an-der-uni-potsdam) (in German) provides further context on my career path and research interests.
+
 ::: {.two-col}
 ::: {}
 ### Interests
